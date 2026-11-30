@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.15.0",
-  "notes": "New: ShopCall link. Stock counts come straight from ShopCall (View › Refresh Stock from ShopCall, and automatically at launch), Send to ShopCall… puts the rig in ShopCall's PatchMap inbox for Orders › Import from PatchMap, and File › Link to Gig… lets you save the patch pack PDF and the rig file into the gig's Drive folder. Also: removing a port with cables asks first; printed schematics tile across sheets instead of shrinking; CSV Pack Repo import reads Category as the department; and PatchMap now shares the BSI look (colours, buttons, dialogs, messages) with ShopCall, StandBy and Loader.",
-  "file": "PatchMap-1.15.0.pmupdate",
-  "sha256": "237f01cdc22a9e40fbd83756638e60f4b83ea186733079580c02f3360685813c",
-  "size": 961156,
-  "released": "2026-09-25T17:16:30.578Z",
-  "sig": "rwY6f7dFhvqeEk60qzOJF305BbrjZt7PCp/CqXCavkwuVWp3qjyO7TJrU7elQdblXeWqUs9QQs7tk7XQxFogAg=="
+  "version": "1.16.0",
+  "notes": "Safer saving and updates. An edit made in the last moments before PatchMap closed is no longer lost: quitting saves it, and if PatchMap was closed hard, the next launch keeps it (or, if the saved rig changed meanwhile, keeps both). Rig files are checked when imported: one from a newer PatchMap or another app is refused instead of emptying the open rig, and older files open with a note of anything fixed. Update files installed by hand (double-click or Install Update from File…) must now be signed by BSI, and a file older than the version built into the app no longer removes your installed update.",
+  "file": "PatchMap-1.16.0.pmupdate",
+  "sha256": "25039fd2ea8b7a2a7910a94177458be6f23e79fe762b479ba6e28380c5a2abe6",
+  "size": 966558,
+  "released": "2026-11-30T17:04:31.601Z",
+  "sig": "uRv3DZ56MNJmRTrhDHuGC2IO6CKX84+rNjo3eRFQM6CSCxGWbc0+JCA4dEyMWIlLszeVfwKKvIJwcCyaTLI+BQ=="
 }

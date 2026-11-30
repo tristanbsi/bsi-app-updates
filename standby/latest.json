@@ -1,11 +1,11 @@
 {
   "app": "standby",
-  "version": "0.2.36",
-  "notes": "A network that drops silently heals by itself. After a switch reboot or a Wi-Fi roam the old connection never closes, so a crew screen could sit on HOST LOST and the prompter could say Linked on a dead link, even after the network was back. Every screen and the prompter's link now drop a connection that's been silent for 6 seconds and connect again (with the whole show, and the script resent); the prompter's Companion port lets go of dead connections like the caller does. No update question in front of a show. A prompter Mac opened mid-show asked \"Update StandBy?\" with Install & Restart as…",
-  "file": "StandBy-0.2.36.sbupdate",
-  "sha256": "c9a4cd2943715ef11f05a613e634759b7674cb1ef709b4f2954d0bf7411b779e",
-  "size": 833265,
-  "released": "2026-11-30T16:51:33.037Z",
+  "version": "0.2.37",
+  "notes": "Fixed: the prompter window did nothing in 0.2.35 and 0.2.36. One sentence added to its help tour broke the page's script, so the operator window opened but none of its buttons, the script or the scrolling worked. A new test checks every page's script so it can't happen again. Drag the script tabs to reorder them (Danny): drag a tab left or right; a line shows where it will land. The order is saved with the project. No space after a cue (Danny): + Prompter cue (and Caller cue…) put a space after the cue; now the cue goes exactly where the cursor is.",
+  "file": "StandBy-0.2.37.sbupdate",
+  "sha256": "ba7a744e14f3b3b580f7e8317bcdbd8293fd95837fcfd95d43386363e397218a",
+  "size": 834102,
+  "released": "2026-11-30T18:30:09.088Z",
   "minShell": "0.2.0",
-  "sig": "FvJLjX8HPw8TUym19AsN1z26dpez5VfViZF1WJb28/yR+9rA4B+0szN9hmDsb81lcy3lGlzx+lsiQb0n7HosAg=="
+  "sig": "pi0jwLnPDx+kqtLIle/zk76VLuWk+z6UyuZlHooDe+hl0dOHixJLLqZy6ENbILsmtBr6v1A+texc/EQJreTnAw=="
 }

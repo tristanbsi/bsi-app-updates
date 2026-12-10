@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.17.0",
-  "notes": "PatchMap asks what you want to work on when it opens: resume the rig you had open (with its unsaved changes, if any), start a new rig, or pick one of your 20 newest saved rigs. Starting fresh never drops unsaved work without asking, and opening another rig saves the last one's edits first. Turn it off with PatchMap › Ask What to Open at Launch (also under Appearance…) to go straight back into the last rig, as before. Also: double-click a rack on the canvas to open its rack view.",
-  "file": "PatchMap-1.17.0.pmupdate",
-  "sha256": "1877c2c593fd9ddc22895f0143bf023b7c48a6184e58c06b4bc1df3d5b9236a6",
-  "size": 970874,
-  "released": "2026-12-10T15:27:19.520Z",
-  "sig": "eK0bWa/9GU+Aw1MtehW/qx6N6GzD7401Lw4zMa8TmNFQ40O98ikU+ccUTGuWe3F6NlyMQ8lV0l73+lhFG3R6BA=="
+  "version": "1.22.1",
+  "notes": "The rack's one-line sheet is redrawn by signal flow: sources, processing, amps left to right with straight lines, the network as a bus at the switch, and home runs straight out to one column of labels (1 crossing on Lynah, down from 1,192). The rack elevation is a real front view. Gear that only connects to a rack, like the antennas, sits on the rack's sheet, and a small zone shares a sheet. The install patch sheet is one line a cable (Lynah: 2 pages, was 7). Saved PDFs no longer have a dark border in the dark theme.",
+  "file": "PatchMap-1.22.1.pmupdate",
+  "sha256": "068344a8fdec6a54321ff115c1c4c9f6e2801d5f3f54181aca8fda6c1ff1aef3",
+  "size": 1115596,
+  "released": "2026-12-10T23:35:04.926Z",
+  "sig": "qYhhAKClZNkuWw2YJHTOB/rtnbvPRx+Edsw4Mu00NIV/D+sboedw366iOfmYjXDat8td+Gr5Tn+A3nNkDO3uDg=="
 }

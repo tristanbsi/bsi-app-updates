@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.22.1",
-  "notes": "The rack's one-line sheet is redrawn by signal flow: sources, processing, amps left to right with straight lines, the network as a bus at the switch, and home runs straight out to one column of labels (1 crossing on Lynah, down from 1,192). The rack elevation is a real front view. Gear that only connects to a rack, like the antennas, sits on the rack's sheet, and a small zone shares a sheet. The install patch sheet is one line a cable (Lynah: 2 pages, was 7). Saved PDFs no longer have a dark border in the dark theme.",
-  "file": "PatchMap-1.22.1.pmupdate",
-  "sha256": "068344a8fdec6a54321ff115c1c4c9f6e2801d5f3f54181aca8fda6c1ff1aef3",
-  "size": 1115596,
-  "released": "2026-12-10T23:35:04.926Z",
-  "sig": "qYhhAKClZNkuWw2YJHTOB/rtnbvPRx+Edsw4Mu00NIV/D+sboedw366iOfmYjXDat8td+Gr5Tn+A3nNkDO3uDg=="
+  "version": "1.22.4",
+  "notes": "The rack sheet prints readably: only the ports in use, short tags, the model alone, spaced to fill the page, with device names at 9 pt or more, ports at 7 pt and cable tags at 7.5 pt bold. A rack too big for that at tabloid goes on two sheets (E-03a sources, network and processing; E-03b the amps), with a tag at each end of every line between them.",
+  "file": "PatchMap-1.22.4.pmupdate",
+  "sha256": "96d41207811370301004b7ef12c27a8f456de207281dfefc69b22da151477e76",
+  "size": 1211537,
+  "released": "2026-12-11T18:15:03.198Z",
+  "sig": "qNLvnDj7Pe8L0LjiGvQA+QcQ1K75/PEysF190lAfyq68rV41rKBLDlYTkFgLMQ6Nsy6WOaaTeeikKyJL3nMiBA=="
 }

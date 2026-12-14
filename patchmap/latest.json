@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.22.4",
-  "notes": "The rack sheet prints readably: only the ports in use, short tags, the model alone, spaced to fill the page, with device names at 9 pt or more, ports at 7 pt and cable tags at 7.5 pt bold. A rack too big for that at tabloid goes on two sheets (E-03a sources, network and processing; E-03b the amps), with a tag at each end of every line between them.",
-  "file": "PatchMap-1.22.4.pmupdate",
-  "sha256": "96d41207811370301004b7ef12c27a8f456de207281dfefc69b22da151477e76",
-  "size": 1211537,
-  "released": "2026-12-11T18:15:03.198Z",
-  "sig": "qNLvnDj7Pe8L0LjiGvQA+QcQ1K75/PEysF190lAfyq68rV41rKBLDlYTkFgLMQ6Nsy6WOaaTeeikKyJL3nMiBA=="
+  "version": "1.27.0",
+  "notes": "AVIXA F501.01 cable labels: every cable wrap on 12 mm tape in one file, a Cable labelling schema page before the cable schedule in install packs, future / spare cables (FUTURE, dashed, FOR FUTURE AV USE on the wrap), and print checks for missing, mixed and duplicate IDs.",
+  "file": "PatchMap-1.27.0.pmupdate",
+  "sha256": "dab23149f436507c5cd63996cacad0144f59abd3834a475fd1b91cb9e5a88f39",
+  "size": 1296522,
+  "released": "2026-12-14T20:25:32.509Z",
+  "sig": "Gvh+cXxy9rthxeTqlWwmkp/CSi642wy4i82XAacyAgVLLYUjDfi37KmpE3GdZby6y02tLVCmem5CkkScj6iVBQ=="
 }

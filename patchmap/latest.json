@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.27.0",
-  "notes": "AVIXA F501.01 cable labels: every cable wrap on 12 mm tape in one file, a Cable labelling schema page before the cable schedule in install packs, future / spare cables (FUTURE, dashed, FOR FUTURE AV USE on the wrap), and print checks for missing, mixed and duplicate IDs.",
-  "file": "PatchMap-1.27.0.pmupdate",
-  "sha256": "dab23149f436507c5cd63996cacad0144f59abd3834a475fd1b91cb9e5a88f39",
-  "size": 1296522,
-  "released": "2026-12-14T20:25:32.509Z",
-  "sig": "Gvh+cXxy9rthxeTqlWwmkp/CSi642wy4i82XAacyAgVLLYUjDfi37KmpE3GdZby6y02tLVCmem5CkkScj6iVBQ=="
+  "version": "1.27.1",
+  "notes": "No Sig column on the patch sheet and cable schedule: the ID carries the signal letter. The install cable schedule counts every labelled cable, with rack internal patching as its second part.",
+  "file": "PatchMap-1.27.1.pmupdate",
+  "sha256": "faf3fa7bbcf33f3d8c911ffd6ac22b733b66a4f26d7bfc3447a6a7e6c5e4e635",
+  "size": 1297570,
+  "released": "2026-12-14T23:36:21.312Z",
+  "sig": "Ev9WRomSdr4+KrpfLLFHRnkKSA77Dl7epNYqs/PZrUS0VD8N//kIEYW/KmLOuyq5Mb0CuudFSIv35/KN5D0dCA=="
 }

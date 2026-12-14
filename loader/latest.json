@@ -1,11 +1,11 @@
 {
   "app": "loader",
-  "version": "0.4.30",
-  "notes": "Pack labels print by type. Print Pack Labels now asks for an order: By type puts each kind of case together (all the HDL10s, then the ST12s…, each kind's cases by their ID), so one kind gets labelled in one go; Load order is the old way, truck by truck in the order they go on. Loader remembers your pick. What are we working on? Loader now opens on a card: Resume the load you had open last (Enter picks it), start a New load, start From a shop order, or Open a past load from a list of the 20 newest (All loads… lists every one, and now has a search). Back returns to the card. Untick Ask what to…",
-  "file": "Loader-0.4.30.ldupdate",
-  "sha256": "bd36e22ab714c51eaf784fded87ba4abf2417afac559bf1d0ab74fd8b2bbfbfe",
-  "size": 880648,
-  "released": "2026-12-14T17:09:33.292Z",
+  "version": "0.4.31",
+  "notes": "One label per stack, for cases that travel in pairs. Tick One label per stack on a case type (Edit case), for the video wall cases that only ever travel stacked in the same pairs. Cases of ticked types stacked one on another now share one pack number, so they get one label for the top of the stack, and one scan in ShopCall loads them all, the same as a unit. Stacks of other cases keep a label per case. (Danny: no more pulling stacks apart to label the bottom cases.)",
+  "file": "Loader-0.4.31.ldupdate",
+  "sha256": "63aa06bd8f77ac76c5767b979b65c2c8139818517f1ded5f4734fc73fa68dbbc",
+  "size": 881867,
+  "released": "2026-12-14T19:16:58.626Z",
   "minShell": "0.1.0",
-  "sig": "q8jERODgrwMF88iNp4eq0VwVHsLeqPEGh5h8WD23HjmsIx7b1Kn6130wqnFG7NtKuCclVsJP+A6UpJjGHKdHDg=="
+  "sig": "L6Em4i3zVO1GGM56dX+/ydC52/XZryKi7WdEbBr0tv+CQFfRZCUzB9Yn5UptieGPabQaN06kvaylk1/XyqeTAQ=="
 }

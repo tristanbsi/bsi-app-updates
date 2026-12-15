@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.28.0",
-  "notes": "Rig details is a tab with sections; the Inspector has tabs, with each device's channels; cleaner one-line routing in print.",
-  "file": "PatchMap-1.28.0.pmupdate",
-  "sha256": "624264117c64db4845a20118331d83d725b190972c18f4849adb440fb9d41bae",
-  "size": 1315972,
-  "released": "2026-12-15T00:50:06.769Z",
-  "sig": "w3pHZ8Lq3n8w0K9rL+V7kWr5O9LuZvx7/2U8m13pNjdbI9rBOoGe6FCciinYEQ3aWDx4Ki3edh2a4TDeNlYABA=="
+  "version": "1.28.1",
+  "notes": "The top bar fits on one row again: the rig name and save status are never cut off.",
+  "file": "PatchMap-1.28.1.pmupdate",
+  "sha256": "bd4ec318aa22475b39ec80667d954542d417ac5109ca34621fab104480f0671d",
+  "size": 1317273,
+  "released": "2026-12-15T01:07:01.248Z",
+  "sig": "VooyNL3FMDR8nRbNpX+++uH2mYMIJ/eD2aFw8dURzD7mIb8i9/LPHeHnxf/7n6N/3YUQWNprPRzIu4dJ/vB0Dw=="
 }

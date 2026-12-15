@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.28.2",
-  "notes": "Zoom out further: Fit now shows the whole rig, however big it is.",
-  "file": "PatchMap-1.28.2.pmupdate",
-  "sha256": "ac106955e44542c2e0de15776b443e89dfb84df4a0b4f10d46a4f3690e186921",
-  "size": 1318218,
-  "released": "2026-12-15T01:17:20.579Z",
-  "sig": "c4JuuhOkdT+rHq8f6XJowoywRM9wwQZaclUOAWux9EmgoHwXSiRawNLbFnE25XZmyLGNeQMYp+9QeP83gUNmBw=="
+  "version": "1.29.0",
+  "notes": "Trace: select a cable to see its whole signal path, on the drawing and in the Inspector.",
+  "file": "PatchMap-1.29.0.pmupdate",
+  "sha256": "09f213c1bd53cef52281a49d7c4b4f1f6b993c55dcb7f23e795b6b10cc7f4f1b",
+  "size": 1335202,
+  "released": "2026-12-15T20:16:44.898Z",
+  "sig": "q8qUcWZSykHwGa6uPKNV3nwnrE+J6morRkEcsexJjw150CTKrwcp63oeJ/4RzN7LLBq23hRACaFWl5IMkZwcDQ=="
 }

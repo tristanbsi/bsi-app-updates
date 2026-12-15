@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.28.1",
-  "notes": "The top bar fits on one row again: the rig name and save status are never cut off.",
-  "file": "PatchMap-1.28.1.pmupdate",
-  "sha256": "bd4ec318aa22475b39ec80667d954542d417ac5109ca34621fab104480f0671d",
-  "size": 1317273,
-  "released": "2026-12-15T01:07:01.248Z",
-  "sig": "VooyNL3FMDR8nRbNpX+++uH2mYMIJ/eD2aFw8dURzD7mIb8i9/LPHeHnxf/7n6N/3YUQWNprPRzIu4dJ/vB0Dw=="
+  "version": "1.28.2",
+  "notes": "Zoom out further: Fit now shows the whole rig, however big it is.",
+  "file": "PatchMap-1.28.2.pmupdate",
+  "sha256": "ac106955e44542c2e0de15776b443e89dfb84df4a0b4f10d46a4f3690e186921",
+  "size": 1318218,
+  "released": "2026-12-15T01:17:20.579Z",
+  "sig": "c4JuuhOkdT+rHq8f6XJowoywRM9wwQZaclUOAWux9EmgoHwXSiRawNLbFnE25XZmyLGNeQMYp+9QeP83gUNmBw=="
 }

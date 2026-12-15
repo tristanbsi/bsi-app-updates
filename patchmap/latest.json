@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.27.1",
-  "notes": "No Sig column on the patch sheet and cable schedule: the ID carries the signal letter. The install cable schedule counts every labelled cable, with rack internal patching as its second part.",
-  "file": "PatchMap-1.27.1.pmupdate",
-  "sha256": "faf3fa7bbcf33f3d8c911ffd6ac22b733b66a4f26d7bfc3447a6a7e6c5e4e635",
-  "size": 1297570,
-  "released": "2026-12-14T23:36:21.312Z",
-  "sig": "Ev9WRomSdr4+KrpfLLFHRnkKSA77Dl7epNYqs/PZrUS0VD8N//kIEYW/KmLOuyq5Mb0CuudFSIv35/KN5D0dCA=="
+  "version": "1.28.0",
+  "notes": "Rig details is a tab with sections; the Inspector has tabs, with each device's channels; cleaner one-line routing in print.",
+  "file": "PatchMap-1.28.0.pmupdate",
+  "sha256": "624264117c64db4845a20118331d83d725b190972c18f4849adb440fb9d41bae",
+  "size": 1315972,
+  "released": "2026-12-15T00:50:06.769Z",
+  "sig": "w3pHZ8Lq3n8w0K9rL+V7kWr5O9LuZvx7/2U8m13pNjdbI9rBOoGe6FCciinYEQ3aWDx4Ki3edh2a4TDeNlYABA=="
 }

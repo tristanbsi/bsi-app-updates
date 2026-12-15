@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.29.0",
-  "notes": "Trace: select a cable to see its whole signal path, on the drawing and in the Inspector.",
-  "file": "PatchMap-1.29.0.pmupdate",
-  "sha256": "09f213c1bd53cef52281a49d7c4b4f1f6b993c55dcb7f23e795b6b10cc7f4f1b",
-  "size": 1335202,
-  "released": "2026-12-15T20:16:44.898Z",
-  "sig": "q8qUcWZSykHwGa6uPKNV3nwnrE+J6morRkEcsexJjw150CTKrwcp63oeJ/4RzN7LLBq23hRACaFWl5IMkZwcDQ=="
+  "version": "1.29.1",
+  "notes": "Readable at Fit: cable IDs on the drawing at any zoom, clear of the gear; click a tag to select its cable.",
+  "file": "PatchMap-1.29.1.pmupdate",
+  "sha256": "de48377c5f520f27be7a6b5fbb6c52e95cbb54fc6b8f886c50e50a69fb6a6093",
+  "size": 1341484,
+  "released": "2026-12-15T23:19:40.359Z",
+  "sig": "gC4JJgpdjQOMamVtsDlHRt9mhZUHeRNZ87SNJ5iDkE4RQgrTfVOqJAKsNSDUU0diJUS10fclWQgcWNSjkJoqDA=="
 }

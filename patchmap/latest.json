@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.29.2",
-  "notes": "Fixes: every RF destination, honest label counts, add into free space, better Find, true contents page, a Future CSV column.",
-  "file": "PatchMap-1.29.2.pmupdate",
-  "sha256": "e7a605cc66fd987a943450c4056ea6bcc071a7f41d4bc67192035a7b8c244441",
-  "size": 1351152,
-  "released": "2026-12-16T20:06:23.472Z",
-  "sig": "myCki8WuMsj80eXf5/1bdbK8QXmcbZBPdOXntT0rrMVa5qBdfwjpzEvV2ADhStxQ1SZzC0pSTU42eT3MZe4+Cg=="
+  "version": "1.30.0",
+  "notes": "Adaptive cable labels: cable IDs come in as you zoom, sit on their own cable, and keep the drawing clear when zoomed out.",
+  "file": "PatchMap-1.30.0.pmupdate",
+  "sha256": "b641e94ba000ef4b18a5613e0e28cc039c01dd8e5a59bda47b4590538e780345",
+  "size": 1354411,
+  "released": "2026-12-16T20:26:58.690Z",
+  "sig": "wR+JFFMoXfqbk1Qb7Til7Ck49lLW7XVTSVJXD4H2AaVLoDoo/W4KPpdcD5NBXCW/pIoCdUj4MDS7o5wYgyeYCA=="
 }

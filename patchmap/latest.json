@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.29.1",
-  "notes": "Readable at Fit: cable IDs on the drawing at any zoom, clear of the gear; click a tag to select its cable.",
-  "file": "PatchMap-1.29.1.pmupdate",
-  "sha256": "de48377c5f520f27be7a6b5fbb6c52e95cbb54fc6b8f886c50e50a69fb6a6093",
-  "size": 1341484,
-  "released": "2026-12-15T23:19:40.359Z",
-  "sig": "gC4JJgpdjQOMamVtsDlHRt9mhZUHeRNZ87SNJ5iDkE4RQgrTfVOqJAKsNSDUU0diJUS10fclWQgcWNSjkJoqDA=="
+  "version": "1.29.2",
+  "notes": "Fixes: every RF destination, honest label counts, add into free space, better Find, true contents page, a Future CSV column.",
+  "file": "PatchMap-1.29.2.pmupdate",
+  "sha256": "e7a605cc66fd987a943450c4056ea6bcc071a7f41d4bc67192035a7b8c244441",
+  "size": 1351152,
+  "released": "2026-12-16T20:06:23.472Z",
+  "sig": "myCki8WuMsj80eXf5/1bdbK8QXmcbZBPdOXntT0rrMVa5qBdfwjpzEvV2ADhStxQ1SZzC0pSTU42eT3MZe4+Cg=="
 }

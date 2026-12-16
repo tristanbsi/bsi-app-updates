@@ -1,11 +1,11 @@
 {
   "app": "standby",
-  "version": "0.2.37",
-  "notes": "Fixed: the prompter window did nothing in 0.2.35 and 0.2.36. One sentence added to its help tour broke the page's script, so the operator window opened but none of its buttons, the script or the scrolling worked. A new test checks every page's script so it can't happen again. Drag the script tabs to reorder them (Danny): drag a tab left or right; a line shows where it will land. The order is saved with the project. No space after a cue (Danny): + Prompter cue (and Caller cue…) put a space after the cue; now the cue goes exactly where the cursor is.",
-  "file": "StandBy-0.2.37.sbupdate",
-  "sha256": "ba7a744e14f3b3b580f7e8317bcdbd8293fd95837fcfd95d43386363e397218a",
-  "size": 834102,
-  "released": "2026-11-30T18:30:09.088Z",
+  "version": "0.2.38",
+  "notes": "Fixed: dragging a script tab did nothing (Danny). In 0.2.37 the tab strip cancelled the mouse press on a tab, so a real mouse could never start a drag (it worked only in a simulated test). Tabs now drag left or right as intended. Clicking + Script still keeps your place in the script.",
+  "file": "StandBy-0.2.38.sbupdate",
+  "sha256": "ad2b3d30b39606bf4637cad33deb71dc6644283640ba3940732950a1801d6768",
+  "size": 834264,
+  "released": "2026-12-16T20:35:13.049Z",
   "minShell": "0.2.0",
-  "sig": "pi0jwLnPDx+kqtLIle/zk76VLuWk+z6UyuZlHooDe+hl0dOHixJLLqZy6ENbILsmtBr6v1A+texc/EQJreTnAw=="
+  "sig": "jKnBaseaoVqfovvdmFFOZDRM+XcKKpXelliJBMAUjPsn/x4mkFPZoss+e+pT6+eupyjsmzya4a8TAngYapFvBA=="
 }

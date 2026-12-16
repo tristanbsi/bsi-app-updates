@@ -1,11 +1,11 @@
 {
   "app": "standby",
-  "version": "0.2.38",
-  "notes": "Fixed: dragging a script tab did nothing (Danny). In 0.2.37 the tab strip cancelled the mouse press on a tab, so a real mouse could never start a drag (it worked only in a simulated test). Tabs now drag left or right as intended. Clicking + Script still keeps your place in the script.",
-  "file": "StandBy-0.2.38.sbupdate",
-  "sha256": "ad2b3d30b39606bf4637cad33deb71dc6644283640ba3940732950a1801d6768",
-  "size": 834264,
-  "released": "2026-12-16T20:35:13.049Z",
+  "version": "0.2.39",
+  "notes": "Fixed: M couldn't be typed in the prompter's script (Danny). It opened Messages instead, because the M shortcut only knew about typing in boxes, not in the script. Every letter, number and mark now types into the script; M still opens Messages everywhere else. Checked by typing the whole keyboard into the script with real key presses.",
+  "file": "StandBy-0.2.39.sbupdate",
+  "sha256": "57465871f626c7000f853f29751ad0b409e1bc8e7d1e92bfeadf4305635d9b31",
+  "size": 834514,
+  "released": "2026-12-16T20:56:00.136Z",
   "minShell": "0.2.0",
-  "sig": "jKnBaseaoVqfovvdmFFOZDRM+XcKKpXelliJBMAUjPsn/x4mkFPZoss+e+pT6+eupyjsmzya4a8TAngYapFvBA=="
+  "sig": "MDIcFzl7v/mrqA6JBNthEmACilo1wQmxSERMWXry+0t5MrFpHN/LD5qHl3li13wChqHXm6oJweFcPgwjW2+UBA=="
 }

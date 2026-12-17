@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.31.0",
-  "notes": "Smart device names: names that don't fit on the drawing are shortened step by step (shared abbreviations, compact forms), with the full name on hover and everywhere else.",
-  "file": "PatchMap-1.31.0.pmupdate",
-  "sha256": "2be15bfdbd8e8c016e0ec391c78580582899bc34848b5b0c8857c28264cacd25",
-  "size": 1371601,
-  "released": "2026-12-16T21:48:51.889Z",
-  "sig": "U8kDsx1p5BCFnYZdMWJ3I8aJTd5cbvh3d045NZ3E4hSCr60so4TSTCB0HYBYTuzxEuWUpCL2AHI4I4IKoUO7BA=="
+  "version": "1.32.0",
+  "notes": "Cables keep their routes: adding or moving gear reroutes only the cables it affects, and cables it lands on go round it in neat lanes. Auto layout ▾ → Re-route cables tidies every route without moving gear.",
+  "file": "PatchMap-1.32.0.pmupdate",
+  "sha256": "a8f14d5dbe825120dd42d3d9ab3024622e72357440d42d1f5980c84500031871",
+  "size": 1391351,
+  "released": "2026-12-17T19:54:38.375Z",
+  "sig": "OmULv9u3Fxty27EJjqQQnOTsTLP6tKhosW8Cgb12x1dq2XBCiebQM7UjZVJSJF9zFkI97wIjkyA9WNXYHWf6DQ=="
 }

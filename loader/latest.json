@@ -1,11 +1,11 @@
 {
   "app": "loader",
-  "version": "0.4.31",
-  "notes": "One label per stack, for cases that travel in pairs. Tick One label per stack on a case type (Edit case), for the video wall cases that only ever travel stacked in the same pairs. Cases of ticked types stacked one on another now share one pack number, so they get one label for the top of the stack, and one scan in ShopCall loads them all, the same as a unit. Stacks of other cases keep a label per case. (Danny: no more pulling stacks apart to label the bottom cases.)",
-  "file": "Loader-0.4.31.ldupdate",
-  "sha256": "63aa06bd8f77ac76c5767b979b65c2c8139818517f1ded5f4734fc73fa68dbbc",
-  "size": 881867,
-  "released": "2026-12-14T19:16:58.626Z",
+  "version": "0.4.32",
+  "notes": "Refresh takes off what the order dropped. A case packed from the shop order that the order no longer has (the order went from four chain hoists to two, or a line was taken off) used to stay in the truck. Refresh now lists those cases and offers Take them out (every truck of the gig, load out too) or Keep them. A case packed by hand takes the order's contents. When the order later puts things in a case you packed by hand, Refresh now lists them on it too. (Items marked into a case on ShopCall's pull reach the order a few minutes later; Refresh again if they haven't shown up.)",
+  "file": "Loader-0.4.32.ldupdate",
+  "sha256": "a27d028a1211c04802aae751f7e0d59b1c57397a10a278405024d1ddbe8a2b28",
+  "size": 883481,
+  "released": "2026-12-17T18:49:35.354Z",
   "minShell": "0.1.0",
-  "sig": "L6Em4i3zVO1GGM56dX+/ydC52/XZryKi7WdEbBr0tv+CQFfRZCUzB9Yn5UptieGPabQaN06kvaylk1/XyqeTAQ=="
+  "sig": "YXzbJVVV4xj4AHnpRO48pqEyByTGEaGbVnkm8NmYutJmFFeaXNvAw9y7XAvT5BAC+43N0DGq5UvYXQyTc2HYDQ=="
 }

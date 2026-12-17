@@ -1,11 +1,11 @@
 {
   "app": "standby",
-  "version": "0.2.39",
-  "notes": "Fixed: M couldn't be typed in the prompter's script (Danny). It opened Messages instead, because the M shortcut only knew about typing in boxes, not in the script. Every letter, number and mark now types into the script; M still opens Messages everywhere else. Checked by typing the whole keyboard into the script with real key presses.",
-  "file": "StandBy-0.2.39.sbupdate",
-  "sha256": "57465871f626c7000f853f29751ad0b409e1bc8e7d1e92bfeadf4305635d9b31",
-  "size": 834514,
-  "released": "2026-12-16T20:56:00.136Z",
+  "version": "0.2.40",
+  "notes": "Typing and keyboard shortcuts now stay separate. In Caller, Space runs GO once per press outside text fields, except during Remove, where Enter chooses and Esc cancels. Prompter saves recent edits when switching scripts. Undo works during rehearsal and protects newer edits and other scripts. Held transport keys fire once. Includes the refreshed Companion module.",
+  "file": "StandBy-0.2.40.sbupdate",
+  "sha256": "27a697d440d38ced77e25de7171abcf6d6cad68a0fd79bd2e2855e76c8804982",
+  "size": 837570,
+  "released": "2026-12-17T17:03:24.314Z",
   "minShell": "0.2.0",
-  "sig": "MDIcFzl7v/mrqA6JBNthEmACilo1wQmxSERMWXry+0t5MrFpHN/LD5qHl3li13wChqHXm6oJweFcPgwjW2+UBA=="
+  "sig": "TKMz+PYjeJ6dKGyLpajZOhOgBCvw2A21gE9hlxaBkfXtC6NMh9Hn3rMCul+qhTN26Ru3p/+Yz8uJr9A922R+Bg=="
 }

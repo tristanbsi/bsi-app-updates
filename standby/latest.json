@@ -1,11 +1,11 @@
 {
   "app": "standby",
-  "version": "0.2.41",
-  "notes": "Prompter Show mode now displays the current script’s assigned name above the operator preview.",
-  "file": "StandBy-0.2.41.sbupdate",
-  "sha256": "b1307e156df29ad44211375e102d6b6348c1d7448797adb3c50b17c35dba4d2f",
-  "size": 837512,
-  "released": "2026-12-18T20:17:40.902Z",
+  "version": "0.2.42",
+  "notes": "Show mode places the current script name just after the preview description, closer to the reading area.",
+  "file": "StandBy-0.2.42.sbupdate",
+  "sha256": "8b8e4de19889bf190bb4a100f28308735d2734c90f6ab4d87cdea92e06d0825b",
+  "size": 837575,
+  "released": "2026-12-18T20:26:13.999Z",
   "minShell": "0.2.0",
-  "sig": "fnWcNVI3B5R558MSZF53CiUplNU3DTSUQ0uzYpdApNoEQI7z9KnXQLcKxf/v8oxvRmfzFKjAPFtZTv+k6zhFDA=="
+  "sig": "Jv/AwjqvCr/mWx4Luu3MolXbgAdqslSQz4Bzhgw9h/A9i1cUltGRT8oy/xKTHjmz7OIySWtRRmxy6DcElXzQBA=="
 }

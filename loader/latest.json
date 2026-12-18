@@ -1,11 +1,11 @@
 {
   "app": "loader",
-  "version": "0.4.32",
-  "notes": "Refresh takes off what the order dropped. A case packed from the shop order that the order no longer has (the order went from four chain hoists to two, or a line was taken off) used to stay in the truck. Refresh now lists those cases and offers Take them out (every truck of the gig, load out too) or Keep them. A case packed by hand takes the order's contents. When the order later puts things in a case you packed by hand, Refresh now lists them on it too. (Items marked into a case on ShopCall's pull reach the order a few minutes later; Refresh again if they haven't shown up.)",
-  "file": "Loader-0.4.32.ldupdate",
-  "sha256": "a27d028a1211c04802aae751f7e0d59b1c57397a10a278405024d1ddbe8a2b28",
-  "size": 883481,
-  "released": "2026-12-17T18:49:35.354Z",
+  "version": "0.4.33",
+  "notes": "Every case keeps its own ID. Each case packed in a gig now has an ID of its own that stays with it when it is moved, turned, renumbered, made part of a unit, sent to another truck or planned again for the load out. Send Pack Numbers writes it beside the case on the shop order (a new last column on the hidden Loader and Loader Out tabs; nothing else there changes). A label's QR finds the case, not the number. A pack label's QR now holds the case's ID (or, for cases sharing a load number, their IDs together), so a label still scans to the right case after the truck is repacked. ShopCall takes…",
+  "file": "Loader-0.4.33.ldupdate",
+  "sha256": "6c904d2636f2513ef0724b803206c6b4f3839aa671c940b254bb9a4849707ffb",
+  "size": 898942,
+  "released": "2026-12-18T19:37:13.915Z",
   "minShell": "0.1.0",
-  "sig": "YXzbJVVV4xj4AHnpRO48pqEyByTGEaGbVnkm8NmYutJmFFeaXNvAw9y7XAvT5BAC+43N0DGq5UvYXQyTc2HYDQ=="
+  "sig": "izF3xuNiO4gsXXSupGKetl01UkiS+G8UCg6S2+py59BUgaW20rantNR2IMjrakvDv6RhfKCAuEmwzMyrN1D1CQ=="
 }

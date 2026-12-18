@@ -1,11 +1,11 @@
 {
   "app": "standby",
-  "version": "0.2.40",
-  "notes": "Typing and keyboard shortcuts now stay separate. In Caller, Space runs GO once per press outside text fields, except during Remove, where Enter chooses and Esc cancels. Prompter saves recent edits when switching scripts. Undo works during rehearsal and protects newer edits and other scripts. Held transport keys fire once. Includes the refreshed Companion module.",
-  "file": "StandBy-0.2.40.sbupdate",
-  "sha256": "27a697d440d38ced77e25de7171abcf6d6cad68a0fd79bd2e2855e76c8804982",
-  "size": 837570,
-  "released": "2026-12-17T17:03:24.314Z",
+  "version": "0.2.41",
+  "notes": "Prompter Show mode now displays the current script’s assigned name above the operator preview.",
+  "file": "StandBy-0.2.41.sbupdate",
+  "sha256": "b1307e156df29ad44211375e102d6b6348c1d7448797adb3c50b17c35dba4d2f",
+  "size": 837512,
+  "released": "2026-12-18T20:17:40.902Z",
   "minShell": "0.2.0",
-  "sig": "TKMz+PYjeJ6dKGyLpajZOhOgBCvw2A21gE9hlxaBkfXtC6NMh9Hn3rMCul+qhTN26Ru3p/+Yz8uJr9A922R+Bg=="
+  "sig": "fnWcNVI3B5R558MSZF53CiUplNU3DTSUQ0uzYpdApNoEQI7z9KnXQLcKxf/v8oxvRmfzFKjAPFtZTv+k6zhFDA=="
 }

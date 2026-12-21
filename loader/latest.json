@@ -1,11 +1,11 @@
 {
   "app": "loader",
-  "version": "0.4.34",
-  "notes": "Weight on top counts every tier. A case's \"takes on top\" limit is checked against everything above it, all the way up, for +, every Pack the rest option and cases you place by hand. Before, only the case directly underneath was checked, so a third crate could put 120 lb on a base that takes 100. A slow shop order reply stays with its own load. Refresh and Send are tied to the load and shop order open when they started; a reply that comes back after you opened another load, or after a newer read, changes nothing, and Send refuses if the load changed while its box was up. One physical case,…",
-  "file": "Loader-0.4.34.ldupdate",
-  "sha256": "3a615c0259d2575c0bdf17e038e78660c5fd96b117f7a4948cc95fbe493aa0c5",
-  "size": 912553,
-  "released": "2026-12-21T14:43:34.473Z",
+  "version": "0.4.35",
+  "notes": "Import changes only what your list says: rules, notes, category and cases it doesn't mention stay, and a smaller Qty asks first. Saved now always means your newest change, including changes to a gig's other trucks. Undo and Redo leave what Refresh brought from the shop order alone. A case you keep no longer takes another case's order line. Use PatchMap zones clears a zone a case's gear isn't in any more. Use this load switches the whole gig to the new order.",
+  "file": "Loader-0.4.35.ldupdate",
+  "sha256": "69ce99ac63817d036042bff2bd75ca41645351c20f2f08455293ee595c0eea40",
+  "size": 922680,
+  "released": "2026-12-21T23:05:52.959Z",
   "minShell": "0.1.0",
-  "sig": "jFHBxCSl1RIR8Ede6W+jtjsqvy41pYXLeEa83LLySiRxP2xPUmWAebtv79Tt/bJdznYdf95o6MR/0z8KvaLzCQ=="
+  "sig": "HMxun4opMzwGGsxAQg3s1B2jAI1c1PFM3SnYrQYxNP85LNm/W8n/Of6OnErb9WBqoUU7bU4pGGmMUl1ZpSH9Cw=="
 }

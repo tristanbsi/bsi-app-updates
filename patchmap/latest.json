@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.32.1",
-  "notes": "Your cables and settings are safe: placing a rack kit, updating from the library, importing a rig and removing a port on a duplicate no longer lose or misplace cables, names or unsaved work.",
-  "file": "PatchMap-1.32.1.pmupdate",
-  "sha256": "d3f6ef1d739379272bb6414cab2f4cfd505d88b7698a139097362d157f822c32",
-  "size": 1400187,
-  "released": "2026-12-21T23:09:52.659Z",
-  "sig": "AJhxOVrnZyW2Ka2WDLqkoH/kJjn04Tkb19ny7vDuMBLDIKsE8GKwlrQ6Ol7GCcD7Soe8xJesFDWU43CkKqjMBA=="
+  "version": "1.32.2",
+  "notes": "PatchMap updates no longer carry the ShopCall link's key. If the link works on this Mac, it keeps working: its settings are saved in your own PatchMap folder the first time this version opens.",
+  "file": "PatchMap-1.32.2.pmupdate",
+  "sha256": "f7cbd47cc26ec2627e1d757da30f7d69f372e9d874cd83f22d0050001fff1fba",
+  "size": 1402601,
+  "released": "2026-12-21T23:51:37.196Z",
+  "sig": "CrUasBxKQHfyHL8prbG6bZuNkH1/UKKyt6K8/d6N18syKGaw1fraFMgZ0eIadb5n63B1pEV0bpqePfzkAdjLCQ=="
 }

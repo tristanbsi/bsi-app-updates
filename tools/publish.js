@@ -26,6 +26,8 @@ if (!APPS[appId] || !pkg) fail('usage: node tools/publish.js <patchmap|standby|l
 if (!fs.existsSync(KEY)) fail(`No signing key at ${KEY}`);
 if (minShell && !/^\d+\.\d+\.\d+$/.test(minShell)) fail('--min-shell must look like 1.2.3');
 
+try { require('./check-link-config').checkLinkConfig(pkg); } catch (err) { fail(err.message); }
+
 let man;
 try { man = JSON.parse(execFileSync('/usr/bin/unzip', ['-p', pkg, 'manifest.json'], { encoding: 'utf8' })); } catch { fail(`${pkg} has no manifest.json at its top level`); }
 if (man.app !== appId) fail(`${pkg} is a ${man.app} package, not ${appId}`);
@@ -48,7 +50,7 @@ fs.writeFileSync(latestFile, JSON.stringify(release, null, 2) + '\n');
 console.log(`${APPS[appId].name} ${man.version}: ${file} (${Math.round(buf.length / 1024)} KB)${release.minShell ? `, needs app ${release.minShell}+` : ''}`);
 
 if (!noCommit) {
-  execFileSync('git', ['add', appId], { cwd: repo, stdio: 'inherit' });
+  execFileSync('git', ['add', '--', path.join(appId, file), path.join(appId, 'latest.json')], { cwd: repo, stdio: 'inherit' });
   execFileSync('git', ['commit', '-q', '-m', `${APPS[appId].name} ${man.version}\n\n${man.notes || ''}`.trim()], { cwd: repo, stdio: 'inherit' });
   console.log('Committed. Run `git push` in bsi-app-updates to release it.');
 }

@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.32.0",
-  "notes": "Cables keep their routes: adding or moving gear reroutes only the cables it affects, and cables it lands on go round it in neat lanes. Auto layout ▾ → Re-route cables tidies every route without moving gear.",
-  "file": "PatchMap-1.32.0.pmupdate",
-  "sha256": "a8f14d5dbe825120dd42d3d9ab3024622e72357440d42d1f5980c84500031871",
-  "size": 1391351,
-  "released": "2026-12-17T19:54:38.375Z",
-  "sig": "OmULv9u3Fxty27EJjqQQnOTsTLP6tKhosW8Cgb12x1dq2XBCiebQM7UjZVJSJF9zFkI97wIjkyA9WNXYHWf6DQ=="
+  "version": "1.32.1",
+  "notes": "Your cables and settings are safe: placing a rack kit, updating from the library, importing a rig and removing a port on a duplicate no longer lose or misplace cables, names or unsaved work.",
+  "file": "PatchMap-1.32.1.pmupdate",
+  "sha256": "d3f6ef1d739379272bb6414cab2f4cfd505d88b7698a139097362d157f822c32",
+  "size": 1400187,
+  "released": "2026-12-21T23:09:52.659Z",
+  "sig": "AJhxOVrnZyW2Ka2WDLqkoH/kJjn04Tkb19ny7vDuMBLDIKsE8GKwlrQ6Ol7GCcD7Soe8xJesFDWU43CkKqjMBA=="
 }

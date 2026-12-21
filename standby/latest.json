@@ -1,11 +1,11 @@
 {
   "app": "standby",
-  "version": "0.2.42",
-  "notes": "Show mode places the current script name just after the preview description, closer to the reading area.",
-  "file": "StandBy-0.2.42.sbupdate",
-  "sha256": "8b8e4de19889bf190bb4a100f28308735d2734c90f6ab4d87cdea92e06d0825b",
-  "size": 837575,
-  "released": "2026-12-18T20:26:13.999Z",
+  "version": "0.3.0",
+  "notes": "The prompter can run several scripts as a rundown, with edits held until you press Apply. Calling a show: standby, Undo, unsaved edits and midnight fixes.",
+  "file": "StandBy-0.3.0.sbupdate",
+  "sha256": "a0bfb115509078dad21b7ccf81da82dee1a4d724f4f803482d94a9adc9466077",
+  "size": 869513,
+  "released": "2026-12-21T23:30:25.376Z",
   "minShell": "0.2.0",
-  "sig": "Jv/AwjqvCr/mWx4Luu3MolXbgAdqslSQz4Bzhgw9h/A9i1cUltGRT8oy/xKTHjmz7OIySWtRRmxy6DcElXzQBA=="
+  "sig": "oUw/mHvoCORBit8ylFCSYB+BKVgV5QAePhxnU71fMfXYYzAs3im+fyKRyDDBdh0Yf0a0mM41oYAiJRQgBTiRAA=="
 }

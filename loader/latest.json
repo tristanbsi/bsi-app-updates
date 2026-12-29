@@ -1,11 +1,11 @@
 {
   "app": "loader",
-  "version": "0.4.36",
-  "notes": "Safer sharing across Macs. Loader checks for newer truck plans before sending and safely retries interrupted sends. Update each Mac before sharing plans.",
-  "file": "Loader-0.4.36.ldupdate",
-  "sha256": "64ed0c64de19bcc0a124b506a3dba7f654d01946520767f37d08b70302a0adfa",
-  "size": 927022,
-  "released": "2026-12-22T02:20:55.721Z",
+  "version": "0.4.37",
+  "notes": "Loader checks the shop order before sending load-in and load-out plans. If gear, quantities or cases change, refresh and review the truck before sending again.",
+  "file": "Loader-0.4.37.ldupdate",
+  "sha256": "6662e062e2e3959ea91cb5feed9d7f9521573b9b178044ffe0b5db352355331a",
+  "size": 927899,
+  "released": "2026-12-29T21:53:27.053Z",
   "minShell": "0.1.0",
-  "sig": "oY0DPlxULSm8EjBGb54tHUhBUm+IGp4vX5Rf9E/u7vOZzIkJXgA/1ZIQNKEHQeM7C6tE55bCBMNngICvt5I1DA=="
+  "sig": "WI6P1SWAF2Zr6inkNZ9urAl5eWVn8WPULGSbho46Z/w4OOIDrYfCosXKoS8J/JCALnQUmCVg2zdfbB1YctkvCw=="
 }

@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.32.2",
-  "notes": "PatchMap updates no longer carry the ShopCall link's key. If the link works on this Mac, it keeps working: its settings are saved in your own PatchMap folder the first time this version opens.",
-  "file": "PatchMap-1.32.2.pmupdate",
-  "sha256": "f7cbd47cc26ec2627e1d757da30f7d69f372e9d874cd83f22d0050001fff1fba",
-  "size": 1402601,
-  "released": "2026-12-21T23:51:37.196Z",
-  "sig": "CrUasBxKQHfyHL8prbG6bZuNkH1/UKKyt6K8/d6N18syKGaw1fraFMgZ0eIadb5n63B1pEV0bpqePfzkAdjLCQ=="
+  "version": "1.32.3",
+  "notes": "Install rigs can send their purchase list straight to ShopCall: Packlist › Review and send to ShopCall. Each list is a numbered revision, never added twice, and never replaces a newer one without asking.",
+  "file": "PatchMap-1.32.3.pmupdate",
+  "sha256": "db5b1c73fe7a7f4b7286d9aad80f68cbec503acf650ee733219d554ff619e068",
+  "size": 1411562,
+  "released": "2026-12-29T23:23:38.907Z",
+  "sig": "F9KdSuKMbrowodoAwDSzGzXxyU7jmPLFtBft1y7w4mMURZ64GbluvJg484yYNodAUNATAozhEOCFtEUtXUK+Cg=="
 }

@@ -1,10 +1,10 @@
 {
   "app": "patchmap",
-  "version": "1.32.3",
-  "notes": "Install rigs can send their purchase list straight to ShopCall: Packlist › Review and send to ShopCall. Each list is a numbered revision, never added twice, and never replaces a newer one without asking.",
-  "file": "PatchMap-1.32.3.pmupdate",
-  "sha256": "db5b1c73fe7a7f4b7286d9aad80f68cbec503acf650ee733219d554ff619e068",
-  "size": 1411562,
-  "released": "2026-12-29T23:23:38.907Z",
-  "sig": "F9KdSuKMbrowodoAwDSzGzXxyU7jmPLFtBft1y7w4mMURZ64GbluvJg484yYNodAUNATAozhEOCFtEUtXUK+Cg=="
+  "version": "1.33.0",
+  "notes": "Import CableRuns measurements from the Packlist. Map each run to one or more cables, review proposed lengths and apply only checked changes. Manual lengths and looms stay protected.",
+  "file": "PatchMap-1.33.0.pmupdate",
+  "sha256": "c4db42eb338593cbadd4fffcd6f537432b8ac16c0200910e23a3c92ee67cb0b6",
+  "size": 1422520,
+  "released": "2026-12-30T00:05:41.450Z",
+  "sig": "tLIkdwtT1zWSWChtdwCvgLszOMzLFL96h0bYjHyDkp1yov7vTT87z5pyK0PJVaYeQFMb9YlaAYpY3D9mOFU+DQ=="
 }
